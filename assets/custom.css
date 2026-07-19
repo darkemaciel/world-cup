@@ -1,0 +1,236 @@
+/* FIFA World Cup Analytics - dashboard chrome styling (dark theme) */
+
+:root {
+  --surface-1: #1a1a19;
+  --page-plane: #0d0d0d;
+  --ink-primary: #ffffff;
+  --ink-secondary: #c3c2b7;
+  --ink-muted: #898781;
+  --gridline: #2c2c2a;
+  --axis-line: #383835;
+  --accent: #3987e5;
+  --sidebar-width: 240px;
+}
+
+html, body {
+  background-color: var(--page-plane);
+  color: var(--ink-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  background-color: var(--surface-1);
+  border-right: 1px solid var(--gridline);
+  flex-direction: column;
+  padding: 20px 14px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px 22px 10px;
+  border-bottom: 1px solid var(--gridline);
+  margin-bottom: 16px;
+}
+
+.brand-icon {
+  font-size: 26px;
+  color: var(--accent);
+}
+
+.brand-title {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.1;
+}
+
+.brand-subtitle {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.sidebar-nav .sidebar-link {
+  color: var(--ink-secondary) !important;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 4px;
+  font-size: 14px;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar-nav .sidebar-link:hover {
+  background-color: #262624;
+  color: var(--ink-primary) !important;
+}
+
+.sidebar-nav .nav-link.active {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+}
+
+.sidebar-offcanvas {
+  background-color: var(--surface-1) !important;
+  color: var(--ink-primary);
+  width: 260px !important;
+}
+
+.mobile-navbar {
+  border-bottom: 1px solid var(--gridline);
+}
+
+.sidebar-toggle-btn {
+  margin-right: 12px;
+}
+
+.navbar-brand-mobile {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+/* --- Content area --- */
+.content-area {
+  flex: 1;
+  padding: 24px 28px 60px 28px;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.page-subtitle {
+  color: var(--ink-muted);
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+/* --- KPI cards --- */
+.kpi-card {
+  background-color: var(--surface-1) !important;
+  border: 1px solid var(--gridline) !important;
+  border-radius: 12px;
+  height: 100%;
+}
+
+.kpi-card-body {
+  position: relative;
+  padding: 18px 18px 14px 18px;
+}
+
+.kpi-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.kpi-label {
+  color: var(--ink-muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 4px;
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi-delta {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+
+/* --- Cards / panels --- */
+.chart-card {
+  background-color: var(--surface-1);
+  border: 1px solid var(--gridline);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--ink-primary);
+}
+
+/* --- Filters --- */
+.filter-row {
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.dashboard-dropdown .Select-control,
+.dashboard-dropdown .dash-dropdown {
+  background-color: var(--surface-1);
+}
+
+.export-btn-group {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+/* --- DataTable dark overrides --- */
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner table {
+  background-color: var(--surface-1) !important;
+}
+
+/* --- RangeSlider/Slider tooltip (defaults to a white-on-white bubble) --- */
+.dash-slider-tooltip {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* --- Narrative / insight cards --- */
+.narrative-alert {
+  background-color: #1f2a38 !important;
+  border: 1px solid #2c3d52 !important;
+  color: var(--ink-secondary) !important;
+  border-radius: 10px;
+}
+
+.disclaimer-alert {
+  background-color: #2c2410 !important;
+  border: 1px solid #4a3d17 !important;
+  color: #e8d38a !important;
+  border-radius: 10px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 991.98px) {
+  .content-area {
+    padding: 18px 16px 50px 16px;
+  }
+}

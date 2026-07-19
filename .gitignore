@@ -1,0 +1,59 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Data (raw data is proprietary size / regenerable; keep external empty)
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+
+# Trained models (regenerable via training pipeline)
+models/*.pkl
+models/*.joblib
+models/*.cbm
+models/*.txt
+!models/.gitkeep
+
+# Reports / exported artifacts
+reports/*.html
+reports/*.png
+reports/*.pdf
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dash cache
+.cache/
+
+# CatBoost training artifacts
+catboost_info/
+
+# Jupyter checkpoints already covered above
+

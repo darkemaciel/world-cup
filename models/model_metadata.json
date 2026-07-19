@@ -1,0 +1,187 @@
+{
+  "best_model": "logistic_regression",
+  "best_params": {
+    "C": 0.04259059750369844
+  },
+  "decision_threshold": 0.617,
+  "metrics": {
+    "accuracy": 0.8870588235294118,
+    "precision": 0.24074074074074073,
+    "recall": 0.65,
+    "f1": 0.35135135135135137,
+    "roc_auc": 0.8701234567901234,
+    "top1_hit_rate": 0.35,
+    "top3_hit_rate": 0.7
+  },
+  "feature_columns": [
+    "ParticipationsBefore",
+    "TitlesBefore",
+    "RunnerUpsBefore",
+    "ThirdPlacesBefore",
+    "FourthPlacesBefore",
+    "SemifinalsBefore",
+    "QuarterfinalsBefore",
+    "WinsBefore",
+    "DrawsBefore",
+    "LossesBefore",
+    "MatchesPlayedBefore",
+    "GoalsForBefore",
+    "GoalsAgainstBefore",
+    "GoalDifferenceBefore",
+    "AvgGoalsForBefore",
+    "AvgGoalsAgainstBefore",
+    "WinRateBefore",
+    "AproveitamentoBefore",
+    "LastCupPointsPct",
+    "RollingPointsPct3",
+    "RollingPointsPct5",
+    "RollingTitles3",
+    "RollingTitles5",
+    "TrendSlopeBefore",
+    "YearsSinceLastTitle",
+    "YearsSinceLastAppearance",
+    "IsHost"
+  ],
+  "categorical_features": [
+    "Continent"
+  ],
+  "feature_importance": [
+    {
+      "feature": "num__IsHost",
+      "importance": 0.699691
+    },
+    {
+      "feature": "num__YearsSinceLastTitle",
+      "importance": 0.467795
+    },
+    {
+      "feature": "num__RollingTitles5",
+      "importance": 0.374882
+    },
+    {
+      "feature": "num__AvgGoalsForBefore",
+      "importance": 0.310258
+    },
+    {
+      "feature": "num__RollingPointsPct3",
+      "importance": 0.306786
+    },
+    {
+      "feature": "num__AvgGoalsAgainstBefore",
+      "importance": 0.302041
+    },
+    {
+      "feature": "num__AproveitamentoBefore",
+      "importance": 0.251199
+    },
+    {
+      "feature": "num__GoalDifferenceBefore",
+      "importance": 0.230714
+    },
+    {
+      "feature": "cat__Continent_South America",
+      "importance": 0.226881
+    },
+    {
+      "feature": "num__YearsSinceLastAppearance",
+      "importance": 0.225267
+    },
+    {
+      "feature": "num__WinRateBefore",
+      "importance": 0.200337
+    },
+    {
+      "feature": "num__LastCupPointsPct",
+      "importance": 0.18269
+    },
+    {
+      "feature": "num__FourthPlacesBefore",
+      "importance": 0.162848
+    },
+    {
+      "feature": "num__RollingPointsPct5",
+      "importance": 0.150978
+    },
+    {
+      "feature": "num__GoalsForBefore",
+      "importance": 0.14534
+    },
+    {
+      "feature": "num__SemifinalsBefore",
+      "importance": 0.141415
+    },
+    {
+      "feature": "num__QuarterfinalsBefore",
+      "importance": 0.136767
+    },
+    {
+      "feature": "num__ThirdPlacesBefore",
+      "importance": 0.135444
+    },
+    {
+      "feature": "num__DrawsBefore",
+      "importance": 0.133368
+    },
+    {
+      "feature": "num__RunnerUpsBefore",
+      "importance": 0.133107
+    },
+    {
+      "feature": "num__ParticipationsBefore",
+      "importance": 0.12407
+    },
+    {
+      "feature": "num__TitlesBefore",
+      "importance": 0.117624
+    },
+    {
+      "feature": "cat__Continent_North America",
+      "importance": 0.112901
+    },
+    {
+      "feature": "cat__Continent_Africa",
+      "importance": 0.105737
+    },
+    {
+      "feature": "num__TrendSlopeBefore",
+      "importance": 0.077799
+    },
+    {
+      "feature": "cat__Continent_Europe",
+      "importance": 0.056699
+    },
+    {
+      "feature": "cat__Continent_Asia",
+      "importance": 0.056659
+    },
+    {
+      "feature": "num__RollingTitles3",
+      "importance": 0.055742
+    },
+    {
+      "feature": "num__LossesBefore",
+      "importance": 0.04779
+    },
+    {
+      "feature": "num__MatchesPlayedBefore",
+      "importance": 0.039466
+    },
+    {
+      "feature": "num__WinsBefore",
+      "importance": 0.039378
+    },
+    {
+      "feature": "num__GoalsAgainstBefore",
+      "importance": 0.0278
+    },
+    {
+      "feature": "cat__Continent_Oceania",
+      "importance": 0.008602
+    }
+  ],
+  "n_training_rows": 425,
+  "n_positive_labels": 20,
+  "cv_splits": 5,
+  "optuna_trials_per_model": 25,
+  "random_state": 42
+}
